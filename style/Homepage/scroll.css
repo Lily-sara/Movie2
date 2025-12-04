@@ -1,0 +1,65 @@
+.container-movie{
+    width: 100%;
+    height: 600px;
+    background-color: rgb(30, 29, 29);
+
+}
+
+h1{
+    color: rgb(252, 245, 245);
+}
+
+.scroll-movie{
+    width: 100%;
+    height: 300px;
+    grid-auto-flow: column;
+    display: grid;
+    gap: 20px;
+    overflow-x: auto;
+    grid-auto-columns: 300px;
+    background-color: rgb(0, 0, 0);
+}
+
+.scroll-movie::-webkit-scrollbar{
+    display: none;
+}
+
+.card{
+    height: 300px;
+    border-radius: 15px;
+    background-color: rgb(231, 226, 226);
+    position: relative;
+}
+
+.card img{
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+    transition: all 0.5s linear;
+}
+
+
+.card img:hover{
+   transform: scale(1.1);
+}
+.ep{
+    font-size: 15px;
+    color: rgb(233, 243, 173);
+    top: 75%;
+    left: 80%;
+    font-weight: bold;
+    position: absolute;
+}
+
+.text{
+    font-size: 25px;
+    text-align: center;
+    padding: 10px;
+    color: rgb(40, 40, 40);
+    text-shadow: 5px 5px 5px rgb(119, 119, 119);
+    font-weight: bold;
+}
+section{
+    min-height: 60vh;
+    scroll-margin-top:100px ;
+}     

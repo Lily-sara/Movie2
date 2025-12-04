@@ -1,0 +1,217 @@
+
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #111;
+            color: #fff;
+        }
+
+
+        header {
+            margin-top:-100px ;
+            height: 100px;
+            background: #181818;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 18px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo span {
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            font-size: 14px;
+        }
+
+        .nav-link {
+            cursor: pointer;
+            opacity: 0.85;
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .nav-link:hover {
+            opacity: 1;
+            position: relative;
+            color: #f7931e;
+        }
+
+        .profile-circle {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #f7931e;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+
+        main {
+             margin-top:100px ;
+            display: flex;
+            height: calc(100vh - 56px);
+        }
+
+        .video-area {
+            flex: 2;
+            background: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-right: 1px solid #222;
+        }
+
+        .video-frame {
+            width: 95%;
+            height: 80%;
+            border-radius: 4px;
+            background: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .video-frame video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .side-panel {
+            flex: 1;
+            background: #181818;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .title {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .meta {
+            font-size: 12px;
+            color: #bbb;
+            margin-top: 4px;
+        }
+
+        .meta span::after {
+            content: "•";
+            margin: 0 6px;
+        }
+
+        .meta span:last-child::after {
+            content: "";
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 8px;
+        }
+
+        .btn {
+            border-radius: 3px;
+            border: 1px solid #444;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            background: #262626;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .btn:hover {
+            background: #333;
+        }
+
+        .section-title {
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .description-box {
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            padding: 10px 0;
+            font-size: 13px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .description-box span:last-child {
+            font-size: 20px;
+            line-height: 1;
+            cursor: pointer;
+        }
+
+        .episodes-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+            margin-top: 8px;
+        }
+
+        .episodes-grid {
+            margin-top: 10px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+        }
+
+        .episode:hover{
+            background-color: #f7931e;
+        }
+
+        .episode {
+            height: 32px;
+            border-radius: 4px;
+            border: 1px solid #444;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            cursor: pointer;
+            background: #222;
+        }
+
+        .episode.active {
+            background: #f7931e;
+            border-color: #f7931e;
+            color: #000;
+            font-weight: bold;
+        }
+
+        @media (max-width: 900px) {
+            main {
+                flex-direction: column;
+                height: auto;
+            }
+            .side-panel {
+                height: auto;
+            }
+        }
+    section{
+    min-height: 60vh;
+    scroll-margin-top:100px ;
+}   
